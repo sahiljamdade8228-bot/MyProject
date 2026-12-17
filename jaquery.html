@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function()
+    {
+        $("#changtxt").click(function()
+        {
+            $("#heading").text("welcome to jequery!");
+        });
+
+        $("#chngclr").click(function()
+        {
+            $("body").css("background-color","orange");
+        });
+
+        $("#btnhide").click(function()
+        {
+            $("#image").hide();
+        });
+
+        $("#btnshow").click(function()
+        {
+          $("#image").show();
+
+        });
+        
+        $("#image").mouseover(function()
+        {
+            $(this).css("transform","scale(1.0456)");
+
+        });
+        $("#image").mouseenter(function()
+        {
+          alert("Welcome to page");
+
+        });
+
+         $("btnof").click(function() {
+                $("#image1").attr("src", "./oblub.png");
+            });
+
+         $("btnon").click(function() {
+                $("#image1").attr("src", "./gblub.avif");
+            });
+         
+
+    });
+    </script>
+</head>
+<body>
+    <h1 id="heading">good morning everyone</h1>
+
+    <img src="./n4.jpg" alt="" id="image"><br><br>
+    <img src="./gblub.avif" alt="" id="image1">
+    
+
+    <button id="changtxt">Change text</button>
+
+    <button id="chngclr">Change colour</button>
+
+    <button id="btnshow">Show</button>
+
+    <button id="btnhide">Hide</button>
+    <button id="btnon">ON</button>
+    <button id="btnof">OFF</button>
+
+   
+
+</body>
+</html>

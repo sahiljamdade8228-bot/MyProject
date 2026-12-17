@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Gallary</title>
+    <link rel="stylesheet"  
+ href="https://fonts.googleapis.com/css2?family=Moon+Dance&display=swap" rel="stylesheet">">
+    <style>
+        body
+        {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: rgb(144, 27, 27);
+
+        }
+        h1
+        {
+            text-align: center;
+            letter-spacing: 2px;
+            color: gold;
+            font-size: 70px;
+        }
+        .item img
+        {
+            width:100% ;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .item img:hover
+        {
+            transform: scale(1.15);
+
+        }
+        .Gallary
+        {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-auto-rows: 240px;
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .First
+        {
+            grid-column: span 2;
+            grid-row: span 2;
+
+        }
+        .Second
+        {
+            grid-row: span 2 ;
+
+        }
+    .Third 
+    {
+        grid-row: span 1;
+    }    
+    .Fourth
+    {
+        grid-row:span 2 ;
+    }
+    .Fifth
+    {
+        grid-column: span 2;
+    }
+    .item
+    {
+        position: relative;
+        overflow: hidden;
+        border-radius: 13px;
+    }
+    .item h3
+    {
+        position: absolute;
+       color: aquamarine;
+       font-weight: bold;
+       text-shadow: 2px 2px 4px black;
+       bottom: 0;
+       margin: 0;
+       padding: 15px 12px;
+       font-size: 17px;
+       background: transparent;
+    }
+    @media(max-width:738px)
+    {
+
+    .Gallary
+    {
+        grid-template-columns:repeat(2,1fr);
+        grid-auto-rows:220px;
+        gap:16px;
+
+    }
+    .First, .
+    {
+        grid-column: span 2;
+    }
+   
+    .item img
+    {
+     object-fit: cover;
+    }
+
+    }
+    @media(max-width:480px)
+    {
+      .Gallary
+      {
+        grid-template-columns: repeat(2,1fr);
+        grid-auto-flow: 220px;
+        gap: 15px;
+      }
+    .Second ,.Fourth
+    {
+        grid-row: span 1;
+        grid-row: span 1;
+    }
+    .item height: 3px;
+    {
+        font-size: 16px;
+    } 
+    
+    }
+        
+    
+    </style>
+</head>
+<body>
+    <h1>Festivals of Kolhapur ...</h1>
+    <div class="Gallary">
+     <div class="item First">
+        <img src="/img1.jpg" alt="">
+        <h3>श्री संत बाळूमामा भंडारा उत्सव</h3>
+    </div>
+     <div class="item Second ">
+        <img src="/img2.jpg" alt="">
+        <h3>श्री जोतिबाची चैत्र यात्रा </h3>
+    </div>
+     <div class="item ">
+        <img src="/img3.jpg" alt="">
+        <h3>महालक्ष्मी रथोत्सव</h3>
+    </div>
+      <div class="item Third ">
+        <img src="/img7.webp" alt="">
+        <h3>कोल्हापूरचा तेजोमय सोहळा: पंचगंगा घाट दीपोत्सव</h3>
+    </div>  
+      <div class="item Fourth ">
+        <img src="/img 5.jpg" alt="">
+        <h3>श्री अंबाबाई</h3>
+
+    </div>
+     <div class="item Fifth">
+        <img src="/img8.jpg" alt="">
+        <h3> पारंपरिक गणेशोत्सव</h3>
+        
+        
+    </div>
+
+
+
+
+
+
+    
+
+    </div>
+
+  
+</body>
+</html>
